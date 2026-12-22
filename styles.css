@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(img/faded-office.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: "Open Sans", sans-serif;
+    text-align:left;
+    border: solid 4px black;
+    align-items: center;
+    display: flex;
+    align-items: center;       /* centraliza na vertical (meio da tela) */
+    justify-content: flex-start; /* mantém encostado na esquerda */
+}
+
+.hero{
+    
+    padding: 60px 150px;
+}
+
+.container{
+    margin: 0;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+
+h1{
+    color: #020202;
+    font-size: 80px;
+    margin: 0 0 20px 0;
+
+
+    
+}
+
+p{
+    font-size: 40px;
+    margin: 0 0 30px 0;
+    
+}
+
+button{
+    background-color: #0ea5e9;
+    border: none;
+    font-weight: bold;
+    font-size: large;
+    color: aliceblue;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+
+span{
+    border-bottom: 5px solid #0ea5e9;
+    
+}
+
+
